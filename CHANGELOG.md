@@ -22,6 +22,20 @@ so keep the heading bare regardless.
 
 ## Unreleased
 
+## v0.30.0
+
+*Released 2026-11-19.*
+
+- **See what an app's AI model calls cost.** `blankcut spend --app <app>` shows the last 30 days
+  (`--days` for 1 to 90): the estimated cost, calls and tokens, per model and per day. The figures
+  are estimates at the providers' list prices, not a bill. `blankcut spend on --app <app>` turns
+  monitoring on for an app, `off` turns it off, and `blankcut spend status --app <app>` shows which
+  it is and how many of your organization's included apps are monitored. After `on`, figures need
+  a deploy with `blankcut promote` and code in the app that reports its model calls: the model,
+  token counts and timing of each call, never a prompt or an answer. The new `ai-spend` guide
+  (`blankcut sync`) tells a coding agent exactly what that code sends. `--json` on any of them
+  prints the service's answer for a script.
+
 ## v0.29.1
 
 *Released 2026-11-12.*
