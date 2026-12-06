@@ -22,6 +22,23 @@ so keep the heading bare regardless.
 
 ## Unreleased
 
+## v0.31.0
+
+*Released 2026-12-05.*
+
+- **`blankcut status` says which version is running.** A new Version section names the build the
+  app is serving and, when that is not the newest build, where the newest one is: rolling out,
+  starting up, not starting, or later than usual. Until now a status could read "build passed,
+  deploy synced" for the minutes in which the previous build was still serving. For an app with
+  more than one image, each image is listed.
+- **A hold on releases is shown.** When Blank Cut has paused an app's releases (for example after
+  putting it back on an earlier version), `status` says so and names the version it is held at,
+  instead of reporting the newest build as late.
+- **A deploy's build no longer fails on one missed status read.** The build workflow that
+  onboarding writes now retries a status read that fails (the platform's API restarting, a network
+  blip) and gives up only after eight in a row or a refused key. A repository onboarded earlier
+  keeps the workflow it has until a platform pull request updates it.
+
 ## v0.30.0
 
 *Released 2026-11-19.*
