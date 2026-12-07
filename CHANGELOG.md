@@ -22,6 +22,16 @@ so keep the heading bare regardless.
 
 ## Unreleased
 
+## v0.31.1
+
+*Released 2026-12-07.*
+
+- **The agent guidance says how one app calls another.** Code that calls another Blank Cut app,
+  one of your own included, must use that app's public `https://` address. An in-cluster address
+  from another app is not accepted: the connection hangs and then times out, which reads like
+  the other app being down. Run `blankcut sync` in a repository to get the updated guide
+  (`environment.md` in the `blankcut` skill).
+
 ## v0.31.0
 
 *Released 2026-12-05.*
