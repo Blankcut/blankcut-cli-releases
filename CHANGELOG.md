@@ -22,6 +22,21 @@ so keep the heading bare regardless.
 
 ## Unreleased
 
+## v0.32.0
+
+*Released 2026-12-09.*
+
+- **`blankcut email`: send email from your own domain.** `blankcut email setup <domain> --app <APP>
+  --auth --from noreply@<domain> --name "<Brand>"` sends your database's sign-in, invitation and
+  password-reset emails from your domain, with no email account of your own: the DNS records are
+  written for you and the command waits for the domain to be verified. `--secret RESEND_API_KEY`
+  also puts a key that can send from the domain in one of your app's secrets, for the email your
+  app sends itself. `blankcut email status <domain> --app <APP>` shows where it stands.
+- **Your own email provider for sign-in emails.** `blankcut email smtp set --app <APP> --host ...
+  --user ... --from ... --name ... --password-stdin` sends your database's sign-in emails through
+  an SMTP provider you manage (your own Resend account, Postmark, SES), and `blankcut email smtp
+  --app <APP>` shows what they go out through now.
+
 ## v0.31.1
 
 *Released 2026-12-07.*
