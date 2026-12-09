@@ -22,6 +22,17 @@ so keep the heading bare regardless.
 
 ## Unreleased
 
+## v0.32.2
+
+*Released 2026-12-09.*
+
+- **A custom domain moves a Rough Cut app to production.** Pointing a domain at a Rough Cut app
+  (`blankcut domains buy`, `attach` or `transfer start` with `--app`) moves the app to production
+  once the domain is live, and its billing to the production rate from the next invoice; the
+  organization's owners get an email when it happens. The agent guidance now says to tell the
+  person first. Run `blankcut sync` in a repository to get the updated guide (`domains.md` in the
+  `blankcut` skill).
+
 ## v0.32.1
 
 *Released 2026-12-09.*
