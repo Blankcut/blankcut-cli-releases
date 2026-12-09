@@ -22,6 +22,14 @@ so keep the heading bare regardless.
 
 ## Unreleased
 
+## v0.32.1
+
+*Released 2026-12-09.*
+
+- **`blankcut email setup` waits more lightly.** While the domain is being verified it checks the
+  status, and asks the provider to check again only every two minutes, instead of re-running the
+  whole setup every 20 seconds.
+
 ## v0.32.0
 
 *Released 2026-12-09.*
