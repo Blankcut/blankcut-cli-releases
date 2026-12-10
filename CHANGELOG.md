@@ -22,6 +22,17 @@ so keep the heading bare regardless.
 
 ## Unreleased
 
+## v0.32.6
+
+*Released 2026-12-10.*
+
+- **The guidance says what code must do to run as more than one copy.** An app may run several
+  copies at once when it is busy, each billed on its use like the first. `blankcut sync` writes a
+  rule in `AGENTS.md` and a section in the `environment.md` guide: files the app reads back go to
+  storage, sessions and shared caches to Redis or the database, work that must happen once runs
+  from `blankcut schedule` instead of a timer inside the app, and startup work such as migrations
+  must be safe to run from two copies at once. Run `blankcut sync` in a repository to get it.
+
 ## v0.32.5
 
 *Released 2026-12-10.*
