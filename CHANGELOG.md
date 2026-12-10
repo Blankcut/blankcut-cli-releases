@@ -22,6 +22,16 @@ so keep the heading bare regardless.
 
 ## Unreleased
 
+## v0.32.3
+
+*Released 2026-12-09.*
+
+- **`blankcut promote --to-production` moves billing once the deploy succeeds.** When the
+  production deploy that follows the move reports success, the app leaves the Rough Cut rate,
+  frees its Rough Cut slot, shows as production in the console, and its owners get an email. The
+  CLI used to say billing had moved while nothing had. `--to-production` can no longer be
+  combined with `--dry-run`: the move can't be undone, and the pair used to make it for real.
+
 ## v0.32.2
 
 *Released 2026-12-09.*
