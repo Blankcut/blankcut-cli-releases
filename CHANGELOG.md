@@ -22,6 +22,20 @@ so keep the heading bare regardless.
 
 ## Unreleased
 
+## v0.32.4
+
+*Released 2026-12-10.*
+
+- **What to do when the image scan blocks a build is spelled out.** `blankcut sync` writes a fuller
+  `scan.md` guide and a fuller rule in `AGENTS.md`: the steps for a build that failed with "image
+  scan blocked the push", how to fix a package your app does not list itself, what to do about a
+  package inside a tool the image carries (such as the npm in the Node base image), how to rebuild
+  for a finding published after the image was built, and when and how to request a waiver with
+  `blankcut scan waive`. Run `blankcut sync` in a repository to get it.
+- **The scaffolded `Dockerfile` copies `.npmrc`.** A repository that installs with
+  `legacy-peer-deps`, or from a registry of its own, failed `npm ci` in the Dockerfile
+  `blankcut init` writes, because the lockfile was copied without the `.npmrc` it was written with.
+
 ## v0.32.3
 
 *Released 2026-12-09.*
