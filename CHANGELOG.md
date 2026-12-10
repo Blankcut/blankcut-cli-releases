@@ -22,6 +22,14 @@ so keep the heading bare regardless.
 
 ## Unreleased
 
+## v0.32.5
+
+*Released 2026-12-10.*
+
+- **The scan guide names the right field.** The guide `blankcut sync` writes said a finding's
+  `target` shows that a package belongs to the npm inside the base image. It is the finding's
+  `paths` that do. Run `blankcut sync` again if you synced on v0.32.4.
+
 ## v0.32.4
 
 *Released 2026-12-10.*
