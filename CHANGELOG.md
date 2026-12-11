@@ -22,6 +22,21 @@ so keep the heading bare regardless.
 
 ## Unreleased
 
+## v0.33.0
+
+*Released 2026-12-11.*
+
+- **Blank Cut MySQL.** `blankcut database add --app <app> --engine mysql` creates a MySQL 8.4
+  database for an app, `--size starter` (1 GB memory) or `standard` (2 GB, the default), and
+  `--public` to reach it from tools such as MySQL Workbench as well as from the app. It takes
+  about 15 minutes; its settings land in the app's secrets as `DATABASE_URL` and
+  `MYSQL_HOST`/`PORT`/`DATABASE`/`USER`/`PASSWORD`, every connection uses TLS, and it can be
+  restored to any point in the last 14 days. The Blank Cut team sets these up for now.
+- **`blankcut database status --app <app>`** shows whether an app has a database and, for
+  Blank Cut MySQL, its state and the host, port, database and user to connect with.
+- `blankcut sync` writes a section on apps that use Blank Cut MySQL into the `environment.md`
+  guide.
+
 ## v0.32.6
 
 *Released 2026-12-10.*
