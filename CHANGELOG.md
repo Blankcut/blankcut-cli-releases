@@ -22,6 +22,13 @@ so keep the heading bare regardless.
 
 ## Unreleased
 
+## v0.33.1
+
+*Released 2026-12-14.*
+
+- `blankcut deprovision` says when it is removing the app's Blank Cut MySQL database (a final
+  copy of it is kept), and what to do if that removal could not start.
+
 ## v0.33.0
 
 *Released 2026-12-11.*
