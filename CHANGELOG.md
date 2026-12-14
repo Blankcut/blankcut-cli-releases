@@ -22,6 +22,14 @@ so keep the heading bare regardless.
 
 ## Unreleased
 
+## v0.34.0
+
+*Released 2026-12-14.*
+
+- `blankcut database add --engine mysql --database <name>` keeps the name of a database moved
+  from elsewhere: its views and every tool that connects to it name it. Without the flag the
+  database is named after the app, as before.
+
 ## v0.33.2
 
 *Released 2026-12-14.*
