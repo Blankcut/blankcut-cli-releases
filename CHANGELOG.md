@@ -22,6 +22,15 @@ so keep the heading bare regardless.
 
 ## Unreleased
 
+## v0.33.2
+
+*Released 2026-12-14.*
+
+- `blankcut database status` prints, for a Blank Cut MySQL database, the CA file to verify its
+  certificate with and its TLS name: the name the certificate carries. Connect to the TLS name
+  with `--ssl-mode=VERIFY_IDENTITY` (or "Require and Verify Identity" in MySQL Workbench) to check
+  the host name as well as the CA.
+
 ## v0.33.1
 
 *Released 2026-12-14.*
