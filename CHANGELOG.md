@@ -22,6 +22,14 @@ so keep the heading bare regardless.
 
 ## Unreleased
 
+## v0.34.1
+
+*Released 2026-12-16.*
+
+- `blankcut sync` adds a guide for calling Claude (Anthropic) or OpenAI from the app: a deployed
+  app reaches them by an identity the Blank Cut team sets up, with no API key to store. It shows
+  the client code for TypeScript and Python, and how to move an app that uses a key today.
+
 ## v0.34.0
 
 *Released 2026-12-14.*
